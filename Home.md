@@ -18,5 +18,4 @@ On arch based systems:
 
 > pacman -S gcc
 
-Now you can check again the application using `gcc --version`, and see the [Usage](https://github.com/marcospb19
-/loadingNewYear#Usage) section.
+Now you can check again the application using `gcc --version`, and see the [Usage](https://github.com/marcospb19/loadingNewYear#Usage) section.
