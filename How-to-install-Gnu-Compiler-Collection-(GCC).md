@@ -1,4 +1,4 @@
-GCC or Gnu-C-Compiler is used to compile C code
+`gcc` (GNU C Compiler) is necessary to compile LoadingNewYear (you can use an alternate compiler if you know what you're doing)
 
 First check if you already have it installed, run the following command:
 
@@ -26,6 +26,6 @@ On arch based systems:
 
 ---
 
-Now certify again that GCC is installed using `gcc --version`
+Now certify again that `gcc` is installed using `gcc --version`
 
-Then you can proceed to the [Usage](https://github.com/marcospb19/loadingNewYear#Installation) section.
+Then you can proceed to the [Installation](https://github.com/marcospb19/loadingNewYear#Installation) section, back to the README.md.
