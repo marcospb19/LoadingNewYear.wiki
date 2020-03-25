@@ -1,21 +1,31 @@
-GCC is used to compile C code, some linux distributions come by default with GCC installed
+GCC or Gnu-C-Compiler is used to compile C code
 
-First check if you already have it installed
+First check if you already have it installed, run the following command:
 
-> gcc --version
+`gcc --version`
 
-If this don't output the version, you'll need to install GCC
+![Ouput of "gcc --version"](https://i.imgur.com/IGGYdOj.png)
 
-On debian based systems (ubuntu based aswell):
+If the output is different, install it
 
-> sudo apt install build-essential
+---
+
+# Installation
+
+On **debian** and **ubuntu** based systems (mint, elementary...):
+
+`sudo apt install build-essential`
 
 On Fedora based systems:
 
-> sudo yum install gcc
+`sudo yum install gcc`
 
 On arch based systems:
 
-> pacman -S gcc
+`sudo pacman -Sy gcc`
 
-Now you can check again the application using `gcc --version`, and see the [Usage](https://github.com/marcospb19/loadingNewYear#usage) section.
+---
+
+Now certify again that GCC is installed using `gcc --version`
+
+Then you can proceed to the [Usage](https://github.com/marcospb19/loadingNewYear#Installation) section.
